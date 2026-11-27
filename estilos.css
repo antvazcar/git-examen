@@ -30,3 +30,5 @@ main {
 
 table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid #ccc; padding: .5rem; }
+th { background: #1f4e79; color: white; }
+tr:nth-child(even) td { background: #ece8df; }
